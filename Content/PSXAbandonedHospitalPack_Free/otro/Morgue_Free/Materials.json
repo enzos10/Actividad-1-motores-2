@@ -1,0 +1,71 @@
+{
+  "workflow": "metallic-roughness",
+  "normal_convention": "OpenGL +Y",
+  "color_space": {
+    "BaseColor": "sRGB",
+    "Emission": "sRGB",
+    "other_maps": "linear"
+  },
+  "materials": [
+    {
+      "id": "m_mg_armchair",
+      "name": "M_RSG_m_mg_armchair",
+      "maps": {
+        "BaseColor": "Textures/T_RSG_m_mg_armchair_BaseColor.png",
+        "Normal_OpenGL": "Textures/T_RSG_m_mg_armchair_Normal_OpenGL.png",
+        "AO": "Textures/T_RSG_m_mg_armchair_AO.png",
+        "Roughness": "Textures/T_RSG_m_mg_armchair_Roughness.png",
+        "Metallic": "Textures/T_RSG_m_mg_armchair_Metallic.png"
+      },
+      "alpha_mode": "OPAQUE",
+      "alpha_cutoff": 0.5,
+      "two_sided": false,
+      "emission_strength": 0.0
+    },
+    {
+      "id": "m_mg_tools",
+      "name": "M_RSG_m_mg_tools",
+      "maps": {
+        "BaseColor": "Textures/T_RSG_m_mg_tools_BaseColor.png",
+        "Normal_OpenGL": "Textures/T_RSG_m_mg_tools_Normal_OpenGL.png",
+        "AO": "Textures/T_RSG_m_mg_tools_AO.png",
+        "Roughness": "Textures/T_RSG_m_mg_tools_Roughness.png",
+        "Metallic": "Textures/T_RSG_m_mg_tools_Metallic.png"
+      },
+      "alpha_mode": "OPAQUE",
+      "alpha_cutoff": 0.5,
+      "two_sided": false,
+      "emission_strength": 0.0
+    },
+    {
+      "id": "mg-floor-tile-preview",
+      "name": "M_RSG_mg_floor_tile_preview",
+      "maps": {
+        "BaseColor": "Textures/T_RSG_mg_floor_tile_preview_BaseColor.png",
+        "Normal_OpenGL": "Textures/T_RSG_mg_floor_tile_preview_Normal_OpenGL.png",
+        "AO": "Textures/T_RSG_mg_floor_tile_preview_AO.png",
+        "Roughness": "Textures/T_RSG_mg_floor_tile_preview_Roughness.png",
+        "Metallic": "Textures/T_RSG_mg_floor_tile_preview_Metallic.png"
+      },
+      "alpha_mode": "OPAQUE",
+      "alpha_cutoff": 0.5,
+      "two_sided": false,
+      "emission_strength": 0.0
+    },
+    {
+      "id": "mg-wall-standard-atlas",
+      "name": "M_RSG_mg_wall_standard_atlas",
+      "maps": {
+        "BaseColor": "Textures/T_RSG_mg_wall_standard_atlas_BaseColor.png",
+        "Normal_OpenGL": "Textures/T_RSG_mg_wall_standard_atlas_Normal_OpenGL.png",
+        "AO": "Textures/T_RSG_mg_wall_standard_atlas_AO.png",
+        "Roughness": "Textures/T_RSG_mg_wall_standard_atlas_Roughness.png",
+        "Metallic": "Textures/T_RSG_mg_wall_standard_atlas_Metallic.png"
+      },
+      "alpha_mode": "OPAQUE",
+      "alpha_cutoff": 0.5,
+      "two_sided": false,
+      "emission_strength": 0.0
+    }
+  ]
+}

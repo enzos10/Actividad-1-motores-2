@@ -1,0 +1,93 @@
+{
+  "catalog_entries": 6,
+  "units": "meters",
+  "axis_up": "Y",
+  "axis_forward": "-Z",
+  "entries": [
+    {
+      "index": 5,
+      "id": "sm_mg_armchair_6ce0e6_a27872b6",
+      "label": "SM_mg_armchair",
+      "stem": "05_SM_mg_armchair",
+      "triangles": 7041,
+      "reimport_triangles": 7041,
+      "vertices": 3546,
+      "dimensions_m_blender_Z_up": [
+        1.1085177659988403,
+        1.9201787114143372,
+        1.877009632388706
+      ]
+    },
+    {
+      "index": 24,
+      "id": "sm_mg_tool_01_6e3889_f17ed415",
+      "label": "SM_mg_tool_01",
+      "stem": "24_SM_mg_tool_01",
+      "triangles": 1649,
+      "reimport_triangles": 1649,
+      "vertices": 823,
+      "dimensions_m_blender_Z_up": [
+        0.14882832765579224,
+        0.22375883907079697,
+        0.010368755159840148
+      ]
+    },
+    {
+      "index": 26,
+      "id": "sm_mg_tool_03_13acfb_f17ed415",
+      "label": "SM_mg_tool_03",
+      "stem": "26_SM_mg_tool_03",
+      "triangles": 483,
+      "reimport_triangles": 483,
+      "vertices": 245,
+      "dimensions_m_blender_Z_up": [
+        0.025846749544143677,
+        0.23346734791994095,
+        0.01098378729064109
+      ]
+    },
+    {
+      "index": 27,
+      "id": "sm_mg_tool_04_796072_f17ed415",
+      "label": "SM_mg_tool_04",
+      "stem": "27_SM_mg_tool_04",
+      "triangles": 1781,
+      "reimport_triangles": 1781,
+      "vertices": 894,
+      "dimensions_m_blender_Z_up": [
+        0.1919584423303604,
+        0.5640401244163513,
+        0.039713004901550164
+      ]
+    },
+    {
+      "index": 49,
+      "id": "mg_floor_tile_1p5m_mesh_b940b7_9bf09e4e",
+      "label": "Floor tile - variant 01",
+      "stem": "49_Floor_tile_dry",
+      "triangles": 2,
+      "reimport_triangles": 2,
+      "vertices": 4,
+      "dimensions_m_blender_Z_up": [
+        1.5,
+        1.5,
+        3.5762786865234375e-07
+      ]
+    },
+    {
+      "index": 54,
+      "id": "mg_wall_tile_solid_atlas_mesh_e5df28_f7cb9692",
+      "label": "Wall panel - variant 02",
+      "stem": "54_Wall_tiled",
+      "triangles": 140,
+      "reimport_triangles": 140,
+      "vertices": 72,
+      "dimensions_m_blender_Z_up": [
+        3.0,
+        0.27000001072883606,
+        3.000000026345253
+      ]
+    }
+  ],
+  "bonus_rig": "Neutral 78-bone rough posing rig. No animation clips; not animation-ready. The demo environment preserves the original posed static prop."
+}
